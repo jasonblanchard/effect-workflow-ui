@@ -1,0 +1,32 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build output
+dist
+*.tsbuildinfo
+
+# Vite
+.vite
+vite.config.ts.timestamp-*
+
+# SQLite databases (workflow state)
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local tool settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+*.swp

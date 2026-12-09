@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workflows</title>
+    <script>
+      // Follow the system colour scheme. The effectcn tokens switch on the `dark` class.
+      const scheme = matchMedia("(prefers-color-scheme: dark)")
+      const apply = () => document.documentElement.classList.toggle("dark", scheme.matches)
+      apply()
+      scheme.addEventListener("change", apply)
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

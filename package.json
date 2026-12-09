@@ -1,0 +1,45 @@
+{
+  "name": "effect-workflow-ui",
+  "version": "1.0.0",
+  "description": "A UI to visualize, monitor and control Effect durable workflows",
+  "scripts": {
+    "demo": "node src/demo/main.ts",
+    "dev:ui": "vite",
+    "dev": "node --watch src/demo/main.ts & vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.28.0",
+  "type": "module",
+  "dependencies": {
+    "@effect/platform-node": "^4.2.1",
+    "@effect/sql-sqlite-node": "^4.2.1",
+    "effect": "^4.2.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "imports": {
+    "#ui/*": "./src/ui/*.ts",
+    "#lib/*": "./src/lib/*.ts",
+    "#api/*": "./src/api/*.ts",
+    "#app/*": "./src/app/*.ts",
+    "#server/*": "./src/server/*.ts"
+  }
+}
